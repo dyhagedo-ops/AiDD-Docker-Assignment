@@ -374,7 +374,7 @@ main iframe {
 .project-form label {
   margin-top: 1rem;
   font-weight: 600;
-  color: var(--dark);
+  color: #222 !important;
 }
 
 .project-form input,
